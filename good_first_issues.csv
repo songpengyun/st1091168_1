@@ -76,8 +76,8 @@ microsoft/openvmm,Rust,openvmm: emulated nvme configuration,https://github.com/m
 microsoft/qdk-ec,Rust,OutcomeSpecificSimulation::reserve_outcomes panics when branch-bit capacity exceeds outcome capacity,https://github.com/microsoft/qdk-ec/issues/235,3,bug,2026-10-27,2026-10-28
 microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,https://github.com/microsoft/windows-drivers-rs/issues/355,3,,2025-05-14,2025-05-14
 microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,"Agent Review Tool: ""Review result exceeds the Dataverse persistence limit"" for agents with many skills",https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/927,0,,2026-11-02,2026-11-03
-microsoft/scope,TypeScript,Allow editing Azure AI Foundry model,https://github.com/microsoft/scope/issues/1386,0,language: javascript; area: portal,2026-08-31,2026-08-31
 microsoft/vscode-jupyter,TypeScript,Add magic line comments regex pattern as configuration for uncommentMagicCommands,https://github.com/microsoft/vscode-jupyter/issues/16499,0,feature-request,2025-03-24,2025-03-24
+microsoft/scope,TypeScript,Allow editing Azure AI Foundry model,https://github.com/microsoft/scope/issues/1386,1,language: javascript; area: portal,2026-08-31,2026-11-29
 microsoft/scope,TypeScript,"Clarify that prompt features only categorize prompts, don't impact runs",https://github.com/microsoft/scope/issues/1276,1,type: documentation; topic: ui,2026-07-29,2026-09-25
 microsoft/scope,TypeScript,Document model lifecycle and deprecation process,https://github.com/microsoft/scope/issues/1275,1,type: documentation,2026-07-29,2026-09-28
 microsoft/scope,TypeScript,"Token Manager: introduce a structured 'endpoint' secret type returning {endpoint, apiKey, deployment}",https://github.com/microsoft/scope/issues/912,1,type: enhancement; difficulty: moderate; topic: ux,2026-07-29,2026-10-08
