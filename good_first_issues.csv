@@ -43,21 +43,21 @@ microsoft/mssql-django,Python,"JSON-null key lookups use OPENJSON, which require
 microsoft/mssql-django,Python,JSONField key isnull=True over-matches JSON null values on SQL Server (also causes wrong iexact=None on Django < 6.1),https://github.com/microsoft/mssql-django/issues/591,1,bug,2026-09-08,2026-09-08
 microsoft/winml-cli,Python,Minor refactor: reuse _compute_case_signature to compute failed model file name,https://github.com/microsoft/winml-cli/issues/56,1,refactor; NPU; P1; triaged,2026-03-31,2026-06-17
 microsoft/teams-agent-accelerator-libs-py,Python,Provide cleaner api for building citations for memories,https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/72,1,,2024-12-19,2025-11-17
-microsoft/PyRIT,Python,"BUG: AudioAchillesHeel doesn't declare its audio input requirement, so text-only targets fail at send time",https://github.com/microsoft/PyRIT/issues/4705,2,bug,2026-11-27,2026-11-27
-microsoft/PyRIT,Python,DOC: Document the seven text selection strategies missing from the Selectively Converting page,https://github.com/microsoft/PyRIT/issues/4497,2,documentation; help wanted,2026-11-21,2026-11-21
 microsoft/mssql-django,Python,[Django 6.1] JSONField key iexact=None lookup returns wrong results on SQL Server,https://github.com/microsoft/mssql-django/issues/574,2,bug; area: orm-query; area: django-compat,2026-08-07,2026-08-11
 microsoft/OpenAIWorkshop,Python,Fix eslint warnings,https://github.com/microsoft/OpenAIWorkshop/issues/292,2,enhancement,2025-10-03,2025-12-18
 microsoft/vscode-black-formatter,Python,black is using cached pyproject.toml instead of the actual one,https://github.com/microsoft/vscode-black-formatter/issues/569,2,bug; help wanted; needs PR,2025-04-18,2025-04-28
 microsoft/AutoPodcaster,Python,Add devcontainer,https://github.com/microsoft/AutoPodcaster/issues/9,2,enhancement,2025-01-09,2026-09-23
 microsoft/TRELLIS,Python,TRELLIS API,https://github.com/microsoft/TRELLIS/issues/65,2,,2024-12-14,2025-07-21
+microsoft/PyRIT,Python,"BUG: AudioAchillesHeel doesn't declare its audio input requirement, so text-only targets fail at send time",https://github.com/microsoft/PyRIT/issues/4705,3,bug,2026-11-27,2026-11-30
 microsoft/PyRIT,Python,BUG: remove_seeds_from_memory / remove_seed_groups_from_memory delete the whole dataset when given an empty id or hash list,https://github.com/microsoft/PyRIT/issues/4473,3,,2026-11-20,2026-11-22
 microsoft/data-formulator,Python,Docker Support,https://github.com/microsoft/data-formulator/issues/85,3,,2025-02-13,2026-03-14
 microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,4,,2026-09-04,2026-09-05
+microsoft/BitBLAS,Python,"Example of bitblas/ladder with dtypes like int3, int5, int6, int7",https://github.com/microsoft/BitBLAS/issues/244,4,enhancement,2024-11-11,2024-12-16
 microsoft/mssql-python,Python,FEAT: Built-in configurable connection and transient-fault retry logic,https://github.com/microsoft/mssql-python/issues/682,6,enhancement; triage done; up for grabs 🙌; inADO; discussion,2026-07-15,2026-11-19
 microsoft/physical-ai-toolchain,Python,build: refresh and consolidate repository uv pins,https://github.com/microsoft/physical-ai-toolchain/issues/1071,6,build; security,2026-06-30,2026-09-18
 microsoft/data-formulator,Python,Expand chart type supports,https://github.com/microsoft/data-formulator/issues/193,6,help wanted,2025-11-07,2025-12-05
 microsoft/markitdown,Python,File support: chm support,https://github.com/microsoft/markitdown/issues/14,7,enhancement,2024-12-13,2026-06-10
-microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,15,enhancement; open for contribution,2024-12-14,2026-10-16
+microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,16,enhancement; open for contribution,2024-12-14,2026-11-29
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
 microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,18,help wanted,2025-05-13,2026-11-12
 microsoft/autogen,Python,need docs/bicep/etc for how to setup with full TLS between all nodes,https://github.com/microsoft/autogen/issues/4373,21,documentation,2024-11-26,2026-07-01
