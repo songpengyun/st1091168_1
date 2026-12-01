@@ -49,8 +49,8 @@ microsoft/vscode-black-formatter,Python,black is using cached pyproject.toml ins
 microsoft/AutoPodcaster,Python,Add devcontainer,https://github.com/microsoft/AutoPodcaster/issues/9,2,enhancement,2025-01-09,2026-09-23
 microsoft/TRELLIS,Python,TRELLIS API,https://github.com/microsoft/TRELLIS/issues/65,2,,2024-12-14,2025-07-21
 microsoft/PyRIT,Python,"BUG: AudioAchillesHeel doesn't declare its audio input requirement, so text-only targets fail at send time",https://github.com/microsoft/PyRIT/issues/4705,3,bug,2026-11-27,2026-11-30
-microsoft/PyRIT,Python,BUG: remove_seeds_from_memory / remove_seed_groups_from_memory delete the whole dataset when given an empty id or hash list,https://github.com/microsoft/PyRIT/issues/4473,3,,2026-11-20,2026-11-22
 microsoft/data-formulator,Python,Docker Support,https://github.com/microsoft/data-formulator/issues/85,3,,2025-02-13,2026-03-14
+microsoft/PyRIT,Python,"Parent: LLM Vulnerability Scanner Feature Parity with Garak, Giskard, CyberSecEval",https://github.com/microsoft/PyRIT/issues/511,3,help wanted,2024-10-30,2026-10-06
 microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,4,,2026-09-04,2026-09-05
 microsoft/BitBLAS,Python,"Example of bitblas/ladder with dtypes like int3, int5, int6, int7",https://github.com/microsoft/BitBLAS/issues/244,4,enhancement,2024-11-11,2024-12-16
 microsoft/mssql-python,Python,FEAT: Built-in configurable connection and transient-fault retry logic,https://github.com/microsoft/mssql-python/issues/682,6,enhancement; triage done; up for grabs 🙌; inADO; discussion,2026-07-15,2026-11-19
@@ -75,6 +75,7 @@ microsoft/openvmm,Rust,zerocopy: clean up TODOs,https://github.com/microsoft/ope
 microsoft/openvmm,Rust,openvmm: emulated nvme configuration,https://github.com/microsoft/openvmm/issues/1534,2,enhancement,2025-06-18,2025-08-08
 microsoft/qdk-ec,Rust,OutcomeSpecificSimulation::reserve_outcomes panics when branch-bit capacity exceeds outcome capacity,https://github.com/microsoft/qdk-ec/issues/235,3,bug,2026-10-27,2026-10-28
 microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,https://github.com/microsoft/windows-drivers-rs/issues/355,3,,2025-05-14,2025-05-14
+microsoft/windows-drivers-rs,Rust,Add `WDF_STRUCTURE_SIZE` macro equivalent,https://github.com/microsoft/windows-drivers-rs/issues/242,3,enhancement,2024-11-07,2024-12-11
 microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,"Agent Review Tool: ""Review result exceeds the Dataverse persistence limit"" for agents with many skills",https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/927,0,,2026-11-02,2026-11-03
 microsoft/vscode-jupyter,TypeScript,Add magic line comments regex pattern as configuration for uncommentMagicCommands,https://github.com/microsoft/vscode-jupyter/issues/16499,0,feature-request,2025-03-24,2025-03-24
 microsoft/scope,TypeScript,Allow editing Azure AI Foundry model,https://github.com/microsoft/scope/issues/1386,1,language: javascript; area: portal,2026-08-31,2026-11-29
@@ -93,9 +94,8 @@ microsoft/Agent365-nodejs,TypeScript,"Convert ""test-agents"" into E2E tests",ht
 microsoft/vscode-python-debugger,TypeScript,Add a `debugpy.sh` for the no-config debugging,https://github.com/microsoft/vscode-python-debugger/issues/651,2,bug,2025-03-05,2026-11-17
 microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,Import September 2026 release fails during ACP/DLP evaluation even though connectors are available.,https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/858,3,,2026-09-09,2026-11-09
 microsoft/vscode-containers,TypeScript,Add presentation options to Docker extension's compose commands,https://github.com/microsoft/vscode-containers/issues/350,3,,2026-01-22,2026-08-12
-microsoft/teams.ts,TypeScript,[cards] support lowercase and Capitalized JSON values,https://github.com/microsoft/teams.ts/issues/132,3,enhancement,2025-04-09,2025-10-11
 microsoft/genaiscript,TypeScript,Repository map example,https://github.com/microsoft/genaiscript/issues/982,4,samples,2025-01-07,2025-03-19
 microsoft/vscode-python-debugger,TypeScript,Add support for no-config debugging using nushell,https://github.com/microsoft/vscode-python-debugger/issues/647,5,feature-request; needs community feedback,2025-03-04,2026-11-10
 microsoft/teams.ts,TypeScript,Automatically parse feedback value,https://github.com/microsoft/teams.ts/issues/184,7,enhancement,2025-04-26,2026-05-15
-microsoft/vscode,TypeScript,Review AsyncIterableObject usage: potential memory leaks and migration to AsyncIterableProducer,https://github.com/microsoft/vscode/issues/256854,39,help wanted; freeze-slow-crash-leak; debt; perf,2025-07-19,2026-11-10
+microsoft/vscode,TypeScript,Review AsyncIterableObject usage: potential memory leaks and migration to AsyncIterableProducer,https://github.com/microsoft/vscode/issues/256854,39,help wanted; freeze-slow-crash-leak; debt; perf,2025-07-19,2026-11-30
 microsoft/vscode,TypeScript,"Disabled and enabled (workspace) extension Disable button dropdown contains both ""Disable"" and ""Disable (Workspace)"" items",https://github.com/microsoft/vscode/issues/244138,42,bug; help wanted; extensions,2025-03-20,2026-10-18
