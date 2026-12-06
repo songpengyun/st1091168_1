@@ -26,8 +26,8 @@ microsoft/sbi,Go,Add Azure Linux 4 GA images to nightly scan,https://github.com/
 microsoft/TypeScript,Go,Incorrect error message when ASI errors involve a nonstandard newline,https://github.com/microsoft/TypeScript/issues/65433,3,Bug; Help Wanted,2026-11-10,2026-11-17
 microsoft/retina,Go,Update documentation with Hubble CLI and Hubble UI deployment instructions on Retina.,https://github.com/microsoft/retina/issues/1387,3,area/documentation; type/enhancement; scope/S; control-plane/hubble,2025-02-26,2025-05-13
 microsoft/terraform-provider-azuredevops,Go,Full unit test suite isn't running on CI,https://github.com/microsoft/terraform-provider-azuredevops/issues/1439,6,,2025-09-29,2026-09-20
-microsoft/edge-ai,HCL,chore(python): add pip lock files for reproducible builds,https://github.com/microsoft/edge-ai/issues/167,0,enhancement; configuration,2026-02-08,2026-04-19
 microsoft/edge-ai,HCL,docs(testing): add regression test tracking policy,https://github.com/microsoft/edge-ai/issues/176,1,documentation; enhancement,2026-02-08,2026-06-19
+microsoft/edge-ai,HCL,chore(python): add pip lock files for reproducible builds,https://github.com/microsoft/edge-ai/issues/167,1,enhancement; configuration,2026-02-08,2026-12-05
 microsoft/edge-ai,HCL,chore(rust): standardize strip = true across all Rust crates,https://github.com/microsoft/edge-ai/issues/177,2,enhancement; configuration; rust,2026-02-08,2026-04-10
 microsoft/edge-ai,HCL,docs(testing): update testing-validation.md to reflect actual test frameworks,https://github.com/microsoft/edge-ai/issues/144,3,documentation,2026-02-07,2026-09-01
 microsoft/edge-ai,HCL,docs(changelog): add CHANGELOG.md generation,https://github.com/microsoft/edge-ai/issues/143,3,documentation; enhancement,2026-02-07,2026-07-30
@@ -59,7 +59,7 @@ microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/micro
 microsoft/markitdown,Python,File support: chm support,https://github.com/microsoft/markitdown/issues/14,7,enhancement,2024-12-13,2026-06-10
 microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,16,enhancement; open for contribution,2024-12-14,2026-11-29
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
-microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,18,help wanted,2025-05-13,2026-11-12
+microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,19,help wanted,2025-05-13,2026-12-05
 microsoft/autogen,Python,need docs/bicep/etc for how to setup with full TLS between all nodes,https://github.com/microsoft/autogen/issues/4373,21,documentation,2024-11-26,2026-07-01
 microsoft/TRELLIS,Python,Can this be used commercially?,https://github.com/microsoft/TRELLIS/issues/41,30,,2024-12-09,2025-10-18
 microsoft/autogen,Python,Get current message thread from a group chat team.,https://github.com/microsoft/autogen/issues/6085,32,help wanted; proj-agentchat,2025-03-24,2026-09-01
