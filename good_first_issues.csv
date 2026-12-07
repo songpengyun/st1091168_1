@@ -9,13 +9,14 @@ microsoft/ebpf-for-windows,C,Update tests/sample/undocked/map.c,https://github.c
 microsoft/msquic,C,Support in-memory certificate stores,https://github.com/microsoft/msquic/issues/4951,2,feature request; external; Area: API; Area: Core,2025-03-27,2026-05-26
 microsoft/ebpf-for-windows,C,ebpf-verifier is cloned twice,https://github.com/microsoft/ebpf-for-windows/issues/4174,2,blocked; cleanup; triaged; P3,2025-02-03,2026-11-07
 microsoft/PowerToys,C,.opus support for Peek,https://github.com/microsoft/PowerToys/issues/42576,4,Idea-Enhancement; Help Wanted; Status-In progress; Product-Peek,2025-10-18,2026-06-28
+microsoft/ebpf-for-windows,C,Remove redundant use of catch2,https://github.com/microsoft/ebpf-for-windows/issues/3954,5,cleanup; triaged; P2,2024-10-27,2026-11-07
 microsoft/msquic,C,Failing to use close-on-exec,https://github.com/microsoft/msquic/issues/4980,7,OS: Windows (User); OS: Linux; external; Bug: Platform; Triaged,2025-04-08,2026-10-13
 microsoft/msquic,C,2.6.0 : Visual Studio : some warnings as errors,https://github.com/microsoft/msquic/issues/6234,8,Area: Build,2026-08-14,2026-09-04
 microsoft/profile-explorer,C#,Mapping code gap?,https://github.com/microsoft/profile-explorer/issues/7,0,enhancement,2025-02-10,2026-03-27
 microsoft/WPF-Samples,C#,Sample Applications Update to Fluent Theme,https://github.com/microsoft/WPF-Samples/issues/680,2,easy; up-for-grabs; help wanted,2025-02-03,2026-11-04
+microsoft/micronaire,C#,Automated Azure Deployment,https://github.com/microsoft/micronaire/issues/11,2,enhancement,2024-10-14,2024-10-21
 microsoft/aspire,C#,Provide CSV export option in dashboard console logs,https://github.com/microsoft/aspire/issues/11121,3,help wanted; area-dashboard,2025-08-26,2026-07-04
 microsoft/mcp,C#,"[COMMUNITY] Auto generate CHANGELOG, including adding contributors for each release",https://github.com/microsoft/mcp/issues/156,4,help wanted; server-Azure.Mcp; Central-EngSys; community contribution; engineering item,2025-09-03,2026-08-26
-microsoft/aspire,C#,Improve Exception Message for Missing Project Metadata Annotation in ResourceContainerImageBuilder.cs,https://github.com/microsoft/aspire/issues/11299,15,area-app-model,2025-09-09,2026-11-04
 microsoft/microsoft-ui-xaml,C++,Lifetime Stree Test Optimizaton,https://github.com/microsoft/microsoft-ui-xaml/issues/11976,0,,2026-09-23,2026-09-23
 microsoft/snmalloc,C++,Implement accurate size storage for Windows `_msize` and `_recalloc`,https://github.com/microsoft/snmalloc/issues/786,0,enhancement,2025-07-02,2025-07-02
 microsoft/qdk-chemistry,C++,Validate RDM and orbital entropy sizes in wavefunction containers,https://github.com/microsoft/qdk-chemistry/issues/816,1,enhancement; triage; refactor/cleaning,2026-11-19,2026-11-20
@@ -48,14 +49,13 @@ microsoft/OpenAIWorkshop,Python,Fix eslint warnings,https://github.com/microsoft
 microsoft/vscode-black-formatter,Python,black is using cached pyproject.toml instead of the actual one,https://github.com/microsoft/vscode-black-formatter/issues/569,2,bug; help wanted; needs PR,2025-04-18,2025-04-28
 microsoft/AutoPodcaster,Python,Add devcontainer,https://github.com/microsoft/AutoPodcaster/issues/9,2,enhancement,2025-01-09,2026-09-23
 microsoft/TRELLIS,Python,TRELLIS API,https://github.com/microsoft/TRELLIS/issues/65,2,,2024-12-14,2025-07-21
-microsoft/PyRIT,Python,"BUG: AudioAchillesHeel doesn't declare its audio input requirement, so text-only targets fail at send time",https://github.com/microsoft/PyRIT/issues/4705,3,bug,2026-11-27,2026-11-30
 microsoft/data-formulator,Python,Docker Support,https://github.com/microsoft/data-formulator/issues/85,3,,2025-02-13,2026-03-14
 microsoft/PyRIT,Python,"Parent: LLM Vulnerability Scanner Feature Parity with Garak, Giskard, CyberSecEval",https://github.com/microsoft/PyRIT/issues/511,3,help wanted,2024-10-30,2026-10-06
 microsoft/BitBLAS,Python,"Example of bitblas/ladder with dtypes like int3, int5, int6, int7",https://github.com/microsoft/BitBLAS/issues/244,4,enhancement,2024-11-11,2024-12-16
+microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,5,,2026-09-04,2026-12-07
 microsoft/mssql-python,Python,FEAT: Built-in configurable connection and transient-fault retry logic,https://github.com/microsoft/mssql-python/issues/682,6,enhancement; triage done; up for grabs 🙌; inADO; discussion,2026-07-15,2026-11-19
 microsoft/physical-ai-toolchain,Python,build: refresh and consolidate repository uv pins,https://github.com/microsoft/physical-ai-toolchain/issues/1071,6,build; security,2026-06-30,2026-09-18
 microsoft/data-formulator,Python,Expand chart type supports,https://github.com/microsoft/data-formulator/issues/193,6,help wanted,2025-11-07,2025-12-05
-microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,7,,2026-09-04,2026-12-02
 microsoft/markitdown,Python,File support: chm support,https://github.com/microsoft/markitdown/issues/14,7,enhancement,2024-12-13,2026-06-10
 microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,16,enhancement; open for contribution,2024-12-14,2026-11-29
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
