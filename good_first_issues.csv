@@ -9,13 +9,12 @@ microsoft/ebpf-for-windows,C,Update tests/sample/undocked/map.c,https://github.c
 microsoft/msquic,C,Support in-memory certificate stores,https://github.com/microsoft/msquic/issues/4951,2,feature request; external; Area: API; Area: Core,2025-03-27,2026-05-26
 microsoft/ebpf-for-windows,C,ebpf-verifier is cloned twice,https://github.com/microsoft/ebpf-for-windows/issues/4174,2,blocked; cleanup; triaged; P3,2025-02-03,2026-11-07
 microsoft/PowerToys,C,.opus support for Peek,https://github.com/microsoft/PowerToys/issues/42576,4,Idea-Enhancement; Help Wanted; Status-In progress; Product-Peek,2025-10-18,2026-06-28
-microsoft/ebpf-for-windows,C,Remove redundant use of catch2,https://github.com/microsoft/ebpf-for-windows/issues/3954,5,cleanup; triaged; P2,2024-10-27,2026-11-07
 microsoft/msquic,C,Failing to use close-on-exec,https://github.com/microsoft/msquic/issues/4980,7,OS: Windows (User); OS: Linux; external; Bug: Platform; Triaged,2025-04-08,2026-10-13
 microsoft/msquic,C,2.6.0 : Visual Studio : some warnings as errors,https://github.com/microsoft/msquic/issues/6234,8,Area: Build,2026-08-14,2026-09-04
 microsoft/profile-explorer,C#,Mapping code gap?,https://github.com/microsoft/profile-explorer/issues/7,0,enhancement,2025-02-10,2026-03-27
 microsoft/WPF-Samples,C#,Sample Applications Update to Fluent Theme,https://github.com/microsoft/WPF-Samples/issues/680,2,easy; up-for-grabs; help wanted,2025-02-03,2026-11-04
 microsoft/aspire,C#,Provide CSV export option in dashboard console logs,https://github.com/microsoft/aspire/issues/11121,3,help wanted; area-dashboard,2025-08-26,2026-07-04
-microsoft/mcp,C#,"[COMMUNITY] Auto generate CHANGELOG, including adding contributors for each release",https://github.com/microsoft/mcp/issues/156,4,help wanted; server-Azure.Mcp; Central-EngSys; community contribution; engineering item,2025-09-03,2026-08-26
+microsoft/mcp,C#,"[COMMUNITY] Auto generate CHANGELOG, including adding contributors for each release",https://github.com/microsoft/mcp/issues/156,4,help wanted; server-Azure.Mcp; Central-EngSys; community contribution; engineering item,2025-09-03,2026-12-08
 microsoft/microsoft-ui-xaml,C++,Lifetime Stree Test Optimizaton,https://github.com/microsoft/microsoft-ui-xaml/issues/11976,0,,2026-09-23,2026-09-23
 microsoft/snmalloc,C++,Implement accurate size storage for Windows `_msize` and `_recalloc`,https://github.com/microsoft/snmalloc/issues/786,0,enhancement,2025-07-02,2025-07-02
 microsoft/qdk-chemistry,C++,Validate RDM and orbital entropy sizes in wavefunction containers,https://github.com/microsoft/qdk-chemistry/issues/816,1,enhancement; triage; refactor/cleaning,2026-11-19,2026-11-20
@@ -75,6 +74,7 @@ microsoft/openvmm,Rust,zerocopy: clean up TODOs,https://github.com/microsoft/ope
 microsoft/openvmm,Rust,openvmm: emulated nvme configuration,https://github.com/microsoft/openvmm/issues/1534,2,enhancement,2025-06-18,2025-08-08
 microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,https://github.com/microsoft/windows-drivers-rs/issues/355,3,,2025-05-14,2025-05-14
 microsoft/windows-drivers-rs,Rust,Add `WDF_STRUCTURE_SIZE` macro equivalent,https://github.com/microsoft/windows-drivers-rs/issues/242,3,enhancement,2024-11-07,2024-12-11
+microsoft/SynapseML,Scala,"[BUG] VowpalWabbitPythonBase.setInitialModel is unreachable, returns None, and expects a model instead of bytes",https://github.com/microsoft/SynapseML/issues/2922,3,bug; area/vowpal-wabbit; triage; area/python,2026-12-09,2026-12-09
 microsoft/vscode-jupyter,TypeScript,Add magic line comments regex pattern as configuration for uncommentMagicCommands,https://github.com/microsoft/vscode-jupyter/issues/16499,0,feature-request,2025-03-24,2025-03-24
 microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,"Agent Review Tool: ""Review result exceeds the Dataverse persistence limit"" for agents with many skills",https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/927,1,,2026-11-02,2026-12-03
 microsoft/scope,TypeScript,Allow editing Azure AI Foundry model,https://github.com/microsoft/scope/issues/1386,1,language: javascript; area: portal,2026-08-31,2026-11-29
