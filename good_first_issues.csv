@@ -74,7 +74,7 @@ microsoft/openvmm,Rust,zerocopy: clean up TODOs,https://github.com/microsoft/ope
 microsoft/openvmm,Rust,openvmm: emulated nvme configuration,https://github.com/microsoft/openvmm/issues/1534,2,enhancement,2025-06-18,2025-08-08
 microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,https://github.com/microsoft/windows-drivers-rs/issues/355,3,,2025-05-14,2025-05-14
 microsoft/windows-drivers-rs,Rust,Add `WDF_STRUCTURE_SIZE` macro equivalent,https://github.com/microsoft/windows-drivers-rs/issues/242,3,enhancement,2024-11-07,2024-12-11
-microsoft/SynapseML,Scala,"[BUG] VowpalWabbitPythonBase.setInitialModel is unreachable, returns None, and expects a model instead of bytes",https://github.com/microsoft/SynapseML/issues/2922,3,bug; area/vowpal-wabbit; triage; area/python,2026-12-09,2026-12-09
+microsoft/SynapseML,Scala,"[BUG] VowpalWabbitPythonBase.setInitialModel is unreachable, returns None, and expects a model instead of bytes",https://github.com/microsoft/SynapseML/issues/2922,3,bug; area/vowpal-wabbit; triage; area/python,2026-12-09,2026-12-10
 microsoft/vscode-jupyter,TypeScript,Add magic line comments regex pattern as configuration for uncommentMagicCommands,https://github.com/microsoft/vscode-jupyter/issues/16499,0,feature-request,2025-03-24,2025-03-24
 microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,"Agent Review Tool: ""Review result exceeds the Dataverse persistence limit"" for agents with many skills",https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/927,1,,2026-11-02,2026-12-03
 microsoft/scope,TypeScript,Allow editing Azure AI Foundry model,https://github.com/microsoft/scope/issues/1386,1,language: javascript; area: portal,2026-08-31,2026-11-29
