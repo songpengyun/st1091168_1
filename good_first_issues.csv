@@ -75,6 +75,7 @@ microsoft/openvmm,Rust,openvmm: emulated nvme configuration,https://github.com/m
 microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,https://github.com/microsoft/windows-drivers-rs/issues/355,3,,2025-05-14,2025-05-14
 microsoft/windows-drivers-rs,Rust,Add `WDF_STRUCTURE_SIZE` macro equivalent,https://github.com/microsoft/windows-drivers-rs/issues/242,3,enhancement,2024-11-07,2024-12-11
 microsoft/SynapseML,Scala,"[BUG] VowpalWabbitPythonBase.setInitialModel is unreachable, returns None, and expects a model instead of bytes",https://github.com/microsoft/SynapseML/issues/2922,3,bug; area/vowpal-wabbit; triage; area/python,2026-12-09,2026-12-10
+microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,Bug: Agent Insights Hub returns empty metrics for Microsoft Copilot harness agents using environment-level Application Insights telemetry,https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/1010,0,,2026-12-16,2026-12-17
 microsoft/vscode-jupyter,TypeScript,Add magic line comments regex pattern as configuration for uncommentMagicCommands,https://github.com/microsoft/vscode-jupyter/issues/16499,0,feature-request,2025-03-24,2025-03-24
 microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,"Agent Review Tool: ""Review result exceeds the Dataverse persistence limit"" for agents with many skills",https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/927,1,,2026-11-02,2026-12-03
 microsoft/scope,TypeScript,Allow editing Azure AI Foundry model,https://github.com/microsoft/scope/issues/1386,1,language: javascript; area: portal,2026-08-31,2026-11-29
@@ -96,6 +97,5 @@ microsoft/Agent365-nodejs,TypeScript,"Convert ""test-agents"" into E2E tests",ht
 microsoft/genaiscript,TypeScript,Repository map example,https://github.com/microsoft/genaiscript/issues/982,4,samples,2025-01-07,2025-03-19
 microsoft/vscode-python-debugger,TypeScript,Add support for no-config debugging using nushell,https://github.com/microsoft/vscode-python-debugger/issues/647,5,feature-request; needs community feedback,2025-03-04,2026-11-10
 microsoft/teams.ts,TypeScript,Automatically parse feedback value,https://github.com/microsoft/teams.ts/issues/184,7,enhancement,2025-04-26,2026-05-15
-microsoft/vscode,TypeScript,Go to symbol in workspace shortcut in Codespaces (browser) is CTRL-T.,https://github.com/microsoft/vscode/issues/232381,33,help wanted; feature-request; quick-open,2024-10-28,2026-09-01
 microsoft/vscode,TypeScript,Review AsyncIterableObject usage: potential memory leaks and migration to AsyncIterableProducer,https://github.com/microsoft/vscode/issues/256854,39,help wanted; freeze-slow-crash-leak; debt; perf,2025-07-19,2026-11-30
 microsoft/vscode,TypeScript,"Disabled and enabled (workspace) extension Disable button dropdown contains both ""Disable"" and ""Disable (Workspace)"" items",https://github.com/microsoft/vscode/issues/244138,42,bug; help wanted; extensions,2025-03-20,2026-10-18
