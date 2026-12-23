@@ -51,11 +51,11 @@ microsoft/data-formulator,Python,Docker Support,https://github.com/microsoft/dat
 microsoft/BitBLAS,Python,"Example of bitblas/ladder with dtypes like int3, int5, int6, int7",https://github.com/microsoft/BitBLAS/issues/244,4,enhancement,2024-11-11,2024-12-16
 microsoft/apm,Python,The cache-pin warning prints without the [!] status prefix,https://github.com/microsoft/apm/issues/7452,5,type/feature; status/accepted,2026-12-21,2026-12-21
 microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,5,,2026-09-04,2026-12-07
-microsoft/apm,Python,apm install does not report context links whose target file is missing,https://github.com/microsoft/apm/issues/7252,6,type/feature; status/accepted,2026-12-20,2026-12-21
 microsoft/physical-ai-toolchain,Python,build: refresh and consolidate repository uv pins,https://github.com/microsoft/physical-ai-toolchain/issues/1071,6,build; security,2026-06-30,2026-09-18
 microsoft/data-formulator,Python,Expand chart type supports,https://github.com/microsoft/data-formulator/issues/193,6,help wanted,2025-11-07,2025-12-05
 microsoft/markitdown,Python,File support: chm support,https://github.com/microsoft/markitdown/issues/14,7,enhancement,2024-12-13,2026-06-10
 microsoft/apm,Python,Make the lifecycle test worlds independent of the umask,https://github.com/microsoft/apm/issues/7424,9,type/feature; status/accepted,2026-12-21,2026-12-21
+microsoft/apm,Python,apm install does not report context links whose target file is missing,https://github.com/microsoft/apm/issues/7252,9,type/feature; status/accepted,2026-12-20,2026-12-22
 microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,11,help wanted; type/feature; status/in-flight; priority/p3,2026-11-02,2026-12-21
 microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,17,enhancement; open for contribution,2024-12-14,2026-12-19
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
