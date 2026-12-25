@@ -55,11 +55,11 @@ microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/micro
 microsoft/physical-ai-toolchain,Python,build: refresh and consolidate repository uv pins,https://github.com/microsoft/physical-ai-toolchain/issues/1071,6,build; security,2026-06-30,2026-09-18
 microsoft/data-formulator,Python,Expand chart type supports,https://github.com/microsoft/data-formulator/issues/193,6,help wanted,2025-11-07,2025-12-05
 microsoft/markitdown,Python,File support: chm support,https://github.com/microsoft/markitdown/issues/14,7,enhancement,2024-12-13,2026-06-10
-microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,13,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-23
 microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,17,enhancement; open for contribution,2024-12-14,2026-12-19
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
 microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,20,help wanted,2025-05-13,2026-12-07
 microsoft/autogen,Python,need docs/bicep/etc for how to setup with full TLS between all nodes,https://github.com/microsoft/autogen/issues/4373,21,documentation,2024-11-26,2026-07-01
+microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,25,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-25
 microsoft/TRELLIS,Python,Can this be used commercially?,https://github.com/microsoft/TRELLIS/issues/41,30,,2024-12-09,2025-10-18
 microsoft/autogen,Python,Get current message thread from a group chat team.,https://github.com/microsoft/autogen/issues/6085,32,help wanted; proj-agentchat,2025-03-24,2026-09-01
 microsoft/autogen,Python,"open needs encoding='utf-8' for non-english environment, error in playwright_controller.py",https://github.com/microsoft/autogen/issues/5566,34,help wanted,2025-02-16,2026-09-12
