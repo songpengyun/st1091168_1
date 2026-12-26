@@ -14,7 +14,7 @@ microsoft/msquic,C,2.6.0 : Visual Studio : some warnings as errors,https://githu
 microsoft/profile-explorer,C#,Mapping code gap?,https://github.com/microsoft/profile-explorer/issues/7,0,enhancement,2025-02-10,2026-03-27
 microsoft/WPF-Samples,C#,Sample Applications Update to Fluent Theme,https://github.com/microsoft/WPF-Samples/issues/680,2,easy; up-for-grabs; help wanted,2025-02-03,2026-11-04
 microsoft/aspire,C#,Provide CSV export option in dashboard console logs,https://github.com/microsoft/aspire/issues/11121,3,help wanted; area-dashboard,2025-08-26,2026-07-04
-microsoft/mcp,C#,"[COMMUNITY] Auto generate CHANGELOG, including adding contributors for each release",https://github.com/microsoft/mcp/issues/156,4,help wanted; server-Azure.Mcp; Central-EngSys; community contribution; engineering item,2025-09-03,2026-12-08
+microsoft/mcp,C#,"[COMMUNITY] Auto generate CHANGELOG, including adding contributors for each release",https://github.com/microsoft/mcp/issues/156,5,help wanted; server-Azure.Mcp; Central-EngSys; community contribution; engineering item,2025-09-03,2026-12-25
 microsoft/microsoft-ui-xaml,C++,Lifetime Stree Test Optimizaton,https://github.com/microsoft/microsoft-ui-xaml/issues/11976,0,,2026-09-23,2026-09-23
 microsoft/snmalloc,C++,Implement accurate size storage for Windows `_msize` and `_recalloc`,https://github.com/microsoft/snmalloc/issues/786,0,enhancement,2025-07-02,2025-07-02
 microsoft/qdk-chemistry,C++,Validate RDM and orbital entropy sizes in wavefunction containers,https://github.com/microsoft/qdk-chemistry/issues/816,1,enhancement; triage; refactor/cleaning,2026-11-19,2026-11-20
@@ -22,6 +22,7 @@ microsoft/react-native-windows,C++,Scroll wheel behavior differs significantly i
 microsoft/react-native-windows,C++,Deprecate autolink functionality to copy flags from react-native.config.js into ExperimentalFeature.props.,https://github.com/microsoft/react-native-windows/issues/14601,1,enhancement; Code Cleanup; Area: Autolinking,2025-04-22,2025-06-11
 microsoft/react-native-windows,C++,[Bug] init-windows adds incorrect name of Native Codegen File Include,https://github.com/microsoft/react-native-windows/issues/15094,4,bug; Area: CLI,2025-08-29,2026-08-04
 microsoft/sbi,Go,Add Azure Linux 4 GA images to nightly scan,https://github.com/microsoft/sbi/issues/124,1,enhancement,2026-11-19,2026-12-23
+microsoft/brewlet,Go,[Feature]: Add a .NET producer for Brewlet OCI applications,https://github.com/microsoft/brewlet/issues/519,3,enhancement; help wanted,2026-12-20,2026-12-26
 microsoft/TypeScript,Go,Incorrect error message when ASI errors involve a nonstandard newline,https://github.com/microsoft/TypeScript/issues/65433,3,Bug; Help Wanted,2026-11-10,2026-11-17
 microsoft/retina,Go,Update documentation with Hubble CLI and Hubble UI deployment instructions on Retina.,https://github.com/microsoft/retina/issues/1387,3,area/documentation; type/enhancement; scope/S; control-plane/hubble,2025-02-26,2025-05-13
 microsoft/terraform-provider-azuredevops,Go,Full unit test suite isn't running on CI,https://github.com/microsoft/terraform-provider-azuredevops/issues/1439,6,,2025-09-29,2026-09-20
@@ -50,8 +51,7 @@ microsoft/vscode-black-formatter,Python,black is using cached pyproject.toml ins
 microsoft/AutoPodcaster,Python,Add devcontainer,https://github.com/microsoft/AutoPodcaster/issues/9,2,enhancement,2025-01-09,2026-09-23
 microsoft/TRELLIS,Python,TRELLIS API,https://github.com/microsoft/TRELLIS/issues/65,2,,2024-12-14,2025-07-21
 microsoft/data-formulator,Python,Docker Support,https://github.com/microsoft/data-formulator/issues/85,3,,2025-02-13,2026-03-14
-microsoft/BitBLAS,Python,"Example of bitblas/ladder with dtypes like int3, int5, int6, int7",https://github.com/microsoft/BitBLAS/issues/244,4,enhancement,2024-11-11,2024-12-16
-microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,5,,2026-09-04,2026-12-07
+microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,5,,2026-09-04,2026-12-25
 microsoft/physical-ai-toolchain,Python,build: refresh and consolidate repository uv pins,https://github.com/microsoft/physical-ai-toolchain/issues/1071,6,build; security,2026-06-30,2026-09-18
 microsoft/data-formulator,Python,Expand chart type supports,https://github.com/microsoft/data-formulator/issues/193,6,help wanted,2025-11-07,2025-12-05
 microsoft/markitdown,Python,File support: chm support,https://github.com/microsoft/markitdown/issues/14,7,enhancement,2024-12-13,2026-06-10
@@ -59,21 +59,21 @@ microsoft/markitdown,Python,Support for .doc extensions,https://github.com/micro
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
 microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,20,help wanted,2025-05-13,2026-12-07
 microsoft/autogen,Python,need docs/bicep/etc for how to setup with full TLS between all nodes,https://github.com/microsoft/autogen/issues/4373,21,documentation,2024-11-26,2026-07-01
-microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,25,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-25
 microsoft/TRELLIS,Python,Can this be used commercially?,https://github.com/microsoft/TRELLIS/issues/41,30,,2024-12-09,2025-10-18
 microsoft/autogen,Python,Get current message thread from a group chat team.,https://github.com/microsoft/autogen/issues/6085,32,help wanted; proj-agentchat,2025-03-24,2026-09-01
+microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,34,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-25
 microsoft/autogen,Python,"open needs encoding='utf-8' for non-english environment, error in playwright_controller.py",https://github.com/microsoft/autogen/issues/5566,34,help wanted,2025-02-16,2026-09-12
 microsoft/TRELLIS,Python,How to generate 3D assets with more number of faces?,https://github.com/microsoft/TRELLIS/issues/58,34,,2024-12-12,2025-01-25
 microsoft/TRELLIS,Python,Setting Up Trellis on Windows,https://github.com/microsoft/TRELLIS/issues/3,53,,2024-12-06,2025-11-02
 microsoft/openvmm,Rust,remove usages of futures::select! in the repo with futures_concurrency,https://github.com/microsoft/openvmm/issues/1246,0,linting,2025-04-25,2025-06-21
 microsoft/windows-drivers-rs,Rust,Migrate from fs4 to std::File flocks,https://github.com/microsoft/windows-drivers-rs/issues/300,0,,2025-02-20,2025-08-15
+microsoft/windows-drivers-rs,Rust,`cargo wdk build` fails to package drivers with a custom lib name,https://github.com/microsoft/windows-drivers-rs/issues/791,1,,2026-12-25,2026-12-25
 microsoft/openvmm,Rust,repo: move no_std custom error types over to thiserror,https://github.com/microsoft/openvmm/issues/1811,1,,2025-08-05,2025-08-08
 microsoft/openvmm,Rust,Clean up our windows API dependencies,https://github.com/microsoft/openvmm/issues/1061,1,dependencies,2025-03-18,2026-03-09
 microsoft/openvmm,Rust,fdt/builder: enforce BE datatypes on add_prop_array,https://github.com/microsoft/openvmm/issues/777,1,enhancement,2025-02-04,2026-10-14
 microsoft/openvmm,Rust,zerocopy: clean up TODOs,https://github.com/microsoft/openvmm/issues/759,1,dependencies,2025-01-31,2025-07-07
 microsoft/openvmm,Rust,openvmm: emulated nvme configuration,https://github.com/microsoft/openvmm/issues/1534,2,enhancement,2025-06-18,2025-08-08
 microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,https://github.com/microsoft/windows-drivers-rs/issues/355,3,,2025-05-14,2025-05-14
-microsoft/windows-drivers-rs,Rust,Add `WDF_STRUCTURE_SIZE` macro equivalent,https://github.com/microsoft/windows-drivers-rs/issues/242,3,enhancement,2024-11-07,2024-12-11
 microsoft/SynapseML,Scala,"[BUG] VowpalWabbitPythonBase.setInitialModel is unreachable, returns None, and expects a model instead of bytes",https://github.com/microsoft/SynapseML/issues/2922,3,bug; area/vowpal-wabbit; triage; area/python,2026-12-09,2026-12-10
 microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,Bug: Agent Insights Hub returns empty metrics for Microsoft Copilot harness agents using environment-level Application Insights telemetry,https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/1010,0,,2026-12-16,2026-12-17
 microsoft/vscode-jupyter,TypeScript,Add magic line comments regex pattern as configuration for uncommentMagicCommands,https://github.com/microsoft/vscode-jupyter/issues/16499,0,feature-request,2025-03-24,2025-03-24
