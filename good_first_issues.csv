@@ -32,7 +32,6 @@ microsoft/edge-ai,HCL,chore(rust): standardize strip = true across all Rust crat
 microsoft/edge-ai,HCL,docs(testing): update testing-validation.md to reflect actual test frameworks,https://github.com/microsoft/edge-ai/issues/144,3,documentation,2026-02-07,2026-09-01
 microsoft/edge-ai,HCL,docs(changelog): add CHANGELOG.md generation,https://github.com/microsoft/edge-ai/issues/143,3,documentation; enhancement,2026-02-07,2026-07-30
 microsoft/copilot-for-eclipse,Java,The Copilot Chat view retains file context even after the file is closed,https://github.com/microsoft/copilot-for-eclipse/issues/277,2,bug; help wanted,2026-06-05,2026-12-02
-microsoft/typespec,Java,testing: expectDiagnostics() should provide an option to ignore ordering,https://github.com/microsoft/typespec/issues/5818,4,feature; triaged:core; compiler:core,2025-01-30,2026-12-14
 microsoft/copilot-for-eclipse,Java,Unable to use the Java source file corresponding to the class file as context,https://github.com/microsoft/copilot-for-eclipse/issues/117,13,help wanted,2026-04-15,2026-06-25
 microsoft/hve-core,PowerShell,docs: Update stale documentation - docs/planning/brds/sssc-planner-security-brd.md,https://github.com/microsoft/hve-core/issues/2912,2,documentation; needs-triage; stale-docs; automated,2026-09-14,2026-11-07
 microsoft/teams-agent-accelerator-libs-py,Python,Expose the ability to add memory explicitly,https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/57,0,,2024-12-16,2025-01-06
@@ -58,13 +57,13 @@ microsoft/data-formulator,Python,Expand chart type supports,https://github.com/m
 microsoft/markitdown,Python,File support: chm support,https://github.com/microsoft/markitdown/issues/14,7,enhancement,2024-12-13,2026-06-10
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
 microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,18,enhancement; open for contribution,2024-12-14,2026-12-27
-microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,20,help wanted,2025-05-13,2026-12-07
+microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,21,help wanted,2025-05-13,2026-12-29
 microsoft/autogen,Python,need docs/bicep/etc for how to setup with full TLS between all nodes,https://github.com/microsoft/autogen/issues/4373,21,documentation,2024-11-26,2026-07-01
 microsoft/TRELLIS,Python,Can this be used commercially?,https://github.com/microsoft/TRELLIS/issues/41,30,,2024-12-09,2025-10-18
 microsoft/autogen,Python,Get current message thread from a group chat team.,https://github.com/microsoft/autogen/issues/6085,32,help wanted; proj-agentchat,2025-03-24,2026-09-01
 microsoft/autogen,Python,"open needs encoding='utf-8' for non-english environment, error in playwright_controller.py",https://github.com/microsoft/autogen/issues/5566,34,help wanted,2025-02-16,2026-09-12
 microsoft/TRELLIS,Python,How to generate 3D assets with more number of faces?,https://github.com/microsoft/TRELLIS/issues/58,34,,2024-12-12,2025-01-25
-microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,48,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-28
+microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,52,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-29
 microsoft/TRELLIS,Python,Setting Up Trellis on Windows,https://github.com/microsoft/TRELLIS/issues/3,53,,2024-12-06,2025-11-02
 microsoft/openvmm,Rust,remove usages of futures::select! in the repo with futures_concurrency,https://github.com/microsoft/openvmm/issues/1246,0,linting,2025-04-25,2025-06-21
 microsoft/windows-drivers-rs,Rust,Migrate from fs4 to std::File flocks,https://github.com/microsoft/windows-drivers-rs/issues/300,0,,2025-02-20,2025-08-15
@@ -94,6 +93,7 @@ microsoft/vscode-python-debugger,TypeScript,Add a `debugpy.sh` for the no-config
 microsoft/Power-CAT-Copilot-Studio-Kit,TypeScript,Import September 2026 release fails during ACP/DLP evaluation even though connectors are available.,https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit/issues/858,3,,2026-09-09,2026-11-09
 microsoft/vscode-containers,TypeScript,Add presentation options to Docker extension's compose commands,https://github.com/microsoft/vscode-containers/issues/350,3,,2026-01-22,2026-08-12
 microsoft/Agent365-nodejs,TypeScript,"Convert ""test-agents"" into E2E tests",https://github.com/microsoft/Agent365-nodejs/issues/15,3,,2025-10-29,2026-12-16
+microsoft/typespec,TypeScript,testing: expectDiagnostics() should provide an option to ignore ordering,https://github.com/microsoft/typespec/issues/5818,4,feature; triaged:core; compiler:core,2025-01-30,2026-12-14
 microsoft/genaiscript,TypeScript,Repository map example,https://github.com/microsoft/genaiscript/issues/982,4,samples,2025-01-07,2025-03-19
 microsoft/vscode-python-debugger,TypeScript,Add support for no-config debugging using nushell,https://github.com/microsoft/vscode-python-debugger/issues/647,5,feature-request; needs community feedback,2025-03-04,2026-11-10
 microsoft/teams.ts,TypeScript,Automatically parse feedback value,https://github.com/microsoft/teams.ts/issues/184,7,enhancement,2025-04-26,2026-05-15
