@@ -48,9 +48,9 @@ microsoft/OpenAIWorkshop,Python,Fix eslint warnings,https://github.com/microsoft
 microsoft/vscode-black-formatter,Python,black is using cached pyproject.toml instead of the actual one,https://github.com/microsoft/vscode-black-formatter/issues/569,2,bug; help wanted; needs PR,2025-04-18,2025-04-28
 microsoft/AutoPodcaster,Python,Add devcontainer,https://github.com/microsoft/AutoPodcaster/issues/9,2,enhancement,2025-01-09,2026-09-23
 microsoft/TRELLIS,Python,TRELLIS API,https://github.com/microsoft/TRELLIS/issues/65,2,,2024-12-14,2025-07-21
-microsoft/PyRIT,Python,"FIX: Match `NemotronSafetyGuardScorer` harm names in any letter case, and stop scoring hate as `REPRESENTATIONAL`",https://github.com/microsoft/PyRIT/issues/5755,3,help wanted,2026-12-29,2026-12-29
-microsoft/PyRIT,Python,DOC: Document `XPIAManualProcessingWorkflow` on the Workflows page,https://github.com/microsoft/PyRIT/issues/4499,3,documentation; help wanted,2026-11-21,2026-12-28
 microsoft/data-formulator,Python,Docker Support,https://github.com/microsoft/data-formulator/issues/85,3,,2025-02-13,2026-03-14
+microsoft/PyRIT,Python,"FIX: Match `NemotronSafetyGuardScorer` harm names in any letter case, and stop scoring hate as `REPRESENTATIONAL`",https://github.com/microsoft/PyRIT/issues/5755,4,help wanted,2026-12-29,2026-12-31
+microsoft/PyRIT,Python,DOC: Document `XPIAManualProcessingWorkflow` on the Workflows page,https://github.com/microsoft/PyRIT/issues/4499,5,documentation; help wanted,2026-11-21,2027-01-01
 microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,5,,2026-09-04,2026-12-25
 microsoft/physical-ai-toolchain,Python,build: refresh and consolidate repository uv pins,https://github.com/microsoft/physical-ai-toolchain/issues/1071,6,build; security,2026-06-30,2026-09-18
 microsoft/data-formulator,Python,Expand chart type supports,https://github.com/microsoft/data-formulator/issues/193,6,help wanted,2025-11-07,2025-12-05
